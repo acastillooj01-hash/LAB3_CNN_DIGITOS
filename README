@@ -1,0 +1,31 @@
+# Respuestas de análisis
+
+**1. ¿Qué diferencia existe entre una red densa y una CNN?**
+Una red densa procesa todos los datos al mismo tiempo, mientras que una CNN analiza las imágenes por partes para reconocer mejor sus características.
+
+**2. ¿Qué función cumple una capa convolucional?**
+Su función es detectar patrones importantes en la imagen, como líneas, bordes y formas.
+
+**3. ¿Qué representa un filtro en una CNN?**
+Un filtro es una pequeña matriz que recorre la imagen para encontrar ciertas características o patrones.
+
+**4. ¿Qué función cumple MaxPooling?**
+Reduce el tamaño de la imagen conservando la información más importante, haciendo el modelo más rápido y eficiente.
+
+**5. ¿Por qué normalizamos los valores de píxeles?**
+Porque ayuda a que la red neuronal aprenda mejor y el entrenamiento sea más estable.
+
+**6. ¿Por qué usamos softmax en la capa de salida?**
+Porque convierte la salida del modelo en probabilidades y permite identificar cuál es el dígito más probable.
+
+**7. ¿Qué dígitos se confundieron más en la matriz de confusión?**
+Se observaron algunas confusiones entre los dígitos 3, 5, 8 y 9, ya que algunos tienen formas parecidas cuando están escritos a mano.
+
+**8. ¿Por qué algunos dígitos escritos a mano son difíciles de clasificar?**
+Porque cada persona escribe de forma diferente y algunos números pueden verse muy similares.
+
+**9. ¿Qué ventajas tendría usar imágenes de mayor resolución?**
+Se podrían apreciar más detalles del número, lo que ayudaría a mejorar la precisión del modelo.
+
+**10. ¿Qué limitaciones tiene este laboratorio frente a un sistema OCR real?**
+Este laboratorio usa imágenes pequeñas y un conjunto de datos simple, mientras que un sistema OCR real trabaja con imágenes más complejas, diferentes tamaños y condiciones de iluminación.
