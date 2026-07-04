@@ -29,3 +29,8 @@ Se podrían apreciar más detalles del número, lo que ayudaría a mejorar la pr
 
 **10. ¿Qué limitaciones tiene este laboratorio frente a un sistema OCR real?**
 Este laboratorio usa imágenes pequeñas y un conjunto de datos simple, mientras que un sistema OCR real trabaja con imágenes más complejas, diferentes tamaños y condiciones de iluminación.
+
+
+# Conclusión
+
+En este laboratorio aprendí a construir y entrenar una red neuronal convolucional para reconocer dígitos escritos a mano. También comprendí la importancia de la normalización de datos, las capas convolucionales y la evaluación del modelo. Los resultados obtenidos demostraron una alta precisión, lo que confirma que las CNN son una buena opción para tareas de reconocimiento de imágenes.
